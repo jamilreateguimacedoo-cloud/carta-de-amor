@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Secreta ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PANTALLA CONTRASEÑA -->
+<div id="password-screen" class="screen">
+    <h2>💖 Carta Secreta 💖</h2>
+    <input type="password" id="password" placeholder="Ingresa la contraseña">
+    <button onclick="checkPassword()">Entrar</button>
+    <p id="error"></p>
+</div>
+
+<!-- SOBRE -->
+<div id="envelope-screen" class="screen hidden">
+    <div class="envelope" onclick="openEnvelope()">
+        <div class="flap"></div>
+        <div class="body"></div>
+        <p>Tócame 💌</p>
+    </div>
+</div>
+
+<!-- CARTA -->
+<div id="letter-screen" class="screen hidden">
+    <audio id="music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="letter-container">
+
+    <div class="carousel">
+        <img src="foto1.jpg" class="carousel-img active">
+        <img src="foto2.jpg" class="carousel-img">
+        <img src="foto3.jpg" class="carousel-img">
+        <img src="foto4.jpg" class="carousel-img">
+    </div>
+
+    <div class="letter">
+        <h1>Para Ti ❤️</h1>
+
+        <p>
+            Desde que llegaste a mi vida,  
+            todo cambió para mejor.  
+            Eres mi pensamiento favorito  
+            y la razón de mis sonrisas.
+        </p>
+
+        <p>
+            Gracias por existir,  
+            por ser tú  
+            y por hacer mi mundo más bonito.
+        </p>
+
+        <p class="firma">
+            Con todo mi amor,<br>
+            Jamil 💕
+        </p>
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<audio id="music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
